@@ -1,3 +1,19 @@
+<div>
+  <img style="100%" src="https://capsule-render.vercel.app/api?type=rounded&height=120&section=header&reversal=true&text=%F0%9F%91%8B,%22Welcome%20to%20My%20Creative%20Space%22%20%F0%9F%9A%80&fontSize=40&fontColor=Black&fontAlign=50&fontAlignY=50&stroke=dinamic&strokeWidth=50&animation=scaleIn&descSize=40&descAlign=50&descAlignY=75&textBg=false&color=gradient"  />
+</div>
+
+###
+
+![My Banner](Profile.jpg)
+
+###
+
+<div align="center">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=Adeshksingh01.Adeshksingh01&left_color=darkred&right_color=default"  />
+</div>
+
+###
+
 # 💫 About Me:
 Hi, I'm Adesh Kumar Singh — a 2nd-year B.Sc. Data Science student at Shobhit University passionate about turning raw data into predictive models and actionable business insights. I work across both Data Science and Data Analytics, building end-to-end ML & NLP applications, interactive BI dashboards (Power BI & Tableau), and data-driven web apps using Python, SQL, Streamlit, and AWS. Currently focused on Machine Learning pipelines, NLP, and real-world analytics projects, and actively seeking Data Science / Data Analyst internship opportunities.
 
